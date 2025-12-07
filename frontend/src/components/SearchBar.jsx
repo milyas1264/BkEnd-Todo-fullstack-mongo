@@ -19,7 +19,7 @@ export default function SearchBar({
           value={text}
           onChange={(e) => setText(e.target.value)}
           placeholder="Add todo..."
-          className="flex-1 p-2 rounded border"
+          className="flex-1 p-2 rounded border text-green-950"
         />
         <button
           disabled={loading}
@@ -32,7 +32,7 @@ export default function SearchBar({
         <input
           onChange={(e) => onSearch(e.target.value)}
           placeholder="Search..."
-          className="flex-1 p-2 rounded border"
+          className="flex-1 p-2 rounded border text-green-950"
         />
         <div className="flex gap-1">
           <button
